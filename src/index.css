@@ -1,0 +1,64 @@
+@import "tailwindcss";
+/* ===================== */
+/* HORIZONTAL SCROLLBAR */
+/* ===================== */
+.scrollbar-thin-x {
+  scrollbar-width: thin;              /* Firefox */
+  scrollbar-color: #cbd5e1 transparent;
+}
+
+.scrollbar-thin-x::-webkit-scrollbar {
+  height: 4px;
+}
+
+.scrollbar-thin-x::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-thin-x::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 999px;
+}
+
+/* 🔥 ARROWS KILL ZONE */
+.scrollbar-thin-x::-webkit-scrollbar-button:single-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.scrollbar-thin-x::-webkit-scrollbar-button {
+  display: none;
+}
+
+/* =================== */
+/* VERTICAL SCROLLBAR */
+/* =================== */
+.scrollbar-thin-y {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
+
+.scrollbar-thin-y::-webkit-scrollbar {
+  width: 4px;
+}
+
+.scrollbar-thin-y::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-thin-y::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 999px;
+}
+
+/* 🔥 ARROWS KILL ZONE */
+.scrollbar-thin-y::-webkit-scrollbar-button:single-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.scrollbar-thin-y::-webkit-scrollbar-button {
+  display: none;
+}
